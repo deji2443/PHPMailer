@@ -4,3 +4,5 @@ test/testbootstrap.php
 test/*.pem
 build/
 vendor/
+config.bat
+node_modules
