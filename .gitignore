@@ -13,3 +13,5 @@ phpcs.xml
 test/PHPMailerTest.php*nonexistent_file.txt
 phpunit.xml
 /.phpunit.result.cache
+config.bat
+node_modules
